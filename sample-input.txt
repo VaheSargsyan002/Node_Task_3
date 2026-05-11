@@ -1,0 +1,3 @@
+node streams copy files piece by piece
+the transform stream changes this text to uppercase
+custom events make progress easy to follow
